@@ -1,0 +1,64 @@
+img {
+    border-radius: 400px;
+    width: 400px;
+    height: 400px;
+    margin-top: -150px;
+}
+
+aside {
+    float: right;
+}
+
+nav {
+    float: right;
+    padding: 0px 100px 0px 100px;
+
+}
+
+nav a {
+    margin-left: 20px;
+
+}
+
+nav a {
+    font-weight: bolder;
+    color: black;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 40px;
+}
+
+section {
+    padding: 0px 100px 0px 100px;
+}
+
+header h6{
+    padding: 0px 100px 0px 100px;
+    font-weight: bold;
+    
+}
+
+.button input {
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 31, 210);
+    border-radius: 10px;
+    width: 100px;
+    height: 50px;
+}
+
+footer {
+    padding: 50px 100px 0px 100px;
+}
+
+footer a {
+    margin-left: 10px;
+    color: black;
+
+}
+
+nav a:hover {
+    color: red;
+}
+
